@@ -12722,23 +12722,65 @@ function gh({active: T, onLog: Q, closeSim: B}) {
         const G = R.split(" ").join(", ")
           , w = new SpeechSynthesisUtterance;
         w.text = `
-      Kritische Microsoft Windows-Sicherheitswarnung.
-      Ihr Computer wurde nach einer auf Ihrer IP erkannten Intrusion gesperrt.
-      Die IP-Adresse ${r}, die sich in ${O} befindet, verbreitet derzeit ein Trojanisches Pferd-Virus und Spyware.
-      
-      Achtung. Ihre persönlichen Informationen, Bankdaten und Fotos werden auf einen entfernten Server übertragen.
-      
-      Rufen Sie sofort den Notfallsupport an unter: ${G}.
-      
-      Ich wiederhole, die Situation ist kritisch.
-      Schalten Sie Ihren Computer nicht aus und schließen Sie dieses Fenster nicht.
-      Jeder Herunterfahrversuch führt zum dauerhaften Verlust aller Ihrer Daten und zur Sperrung Ihrer Festplatte.
-      
-      Ein zertifizierter Microsoft-Ingenieur wartet darauf, Ihre Maschine zu sichern.
-      Rufen Sie jetzt an unter: ${G}.
-      
-      Fehlercode: B, 7, on, 9.
-      Rufen Sie ${G} an.
+      um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+Rufen Sie den Microsoft
+unter ${G} an
+
+Windows wurde gesperrt Ihre Daten werden gelöscht
+
+um Windows freizuschalten
+Rufen Sie den Microsoft
+unter ${G} an.
     `,
         w.lang = "de-DE",
         w.volume = 1,
