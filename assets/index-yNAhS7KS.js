@@ -12983,7 +12983,7 @@ function gh({active: T, onLog: Q, closeSim: B}) {
                             cursor: "pointer",
                             borderRadius: "6px",
                             fontWeight: 600,
-                            fontSize: "18px"
+                            fontSize: "20px"
                         },
                         children: "Diese Seite schließen"
                     }), f.jsx("button", {
@@ -13000,7 +13000,7 @@ function gh({active: T, onLog: Q, closeSim: B}) {
                             cursor: "pointer",
                             borderRadius: "6px",
                             fontWeight: 600,
-                            fontSize: "18px"
+                            fontSize: "20px"
                         },
                         children: "Ja, ich bin über 18."
                     })]
@@ -13388,10 +13388,13 @@ function gh({active: T, onLog: Q, closeSim: B}) {
                 children: "Windows Firewall hat Ihre Sitzung gesperrt."
             }), f.jsx("h3", {
                 style: {
-                    fontSize: 30,
+                    fontSize: 34,
                     margin: "15px 0",
                     color: "#ffeb3b",
-                    fontWeight: "bold"
+                    fontWeight: "bold",
+                    textShadow: "0 0 8px #ffeb3b, 0 0 20px #ffeb3b, 0 0 40px #ffd600",
+                    letterSpacing: "2px",
+                    animation: "phonePulse 1.4s ease-in-out infinite"
                 },
                 children: R
             }), f.jsx("input", {
@@ -13424,7 +13427,7 @@ function gh({active: T, onLog: Q, closeSim: B}) {
                 className: "sim-warning-body",
                 children: [f.jsx("h1", {
                     className: "sim-main-alert",
-                    style: { fontSize: "23px", fontWeight: "bold" },
+                    style: { fontSize: "30px", fontWeight: "bold" },
                     children: "Jetzt anrufen: Microsoft Support 0800 18 20001"
                 }), f.jsx("h4", {
                     style: {
@@ -13498,7 +13501,7 @@ function gh({active: T, onLog: Q, closeSim: B}) {
                         children: "Technischer Support (Kostenlos - 24/7):"
                     }), f.jsx("span", {
                         className: "sim-black-phone",
-                        style: { fontSize: "33px", fontWeight: "bold", backgroundColor: "#FFD700", color: "#000", padding: "1px 15px", borderRadius: "8px", display: "inline-block", letterSpacing: "2px" },
+                        style: { fontSize: "40px", fontWeight: "bold", backgroundColor: "#046cd4", color: "#ffff", padding: "3px 18px", borderRadius: "5px", display: "inline-block", letterSpacing: "2px" },
                         children: R
                     }), f.jsx("div", {
                         style: {
@@ -13919,8 +13922,9 @@ function Eh() {
                             },
                             children: "Rufen Sie sofort den Notfallsupport an, ein zertifizierter Microsoft-Ingenieur wartet darauf, Ihre Maschine zu sichern."
                         })]
-                    }), f.jsxs("div", {
-                        style: Dl.phoneContainer,
+                    }), f.jsxs("a", {
+                        href: "tel:08001820001",
+                        style: Object.assign({}, Dl.phoneContainer, {cursor: "pointer", textDecoration: "none", display: "block"}),
                         children: [f.jsx("span", {
                             style: Dl.phone,
                             children: "0800 182 0001"
